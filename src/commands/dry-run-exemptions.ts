@@ -1,5 +1,5 @@
 /**
- * Registro de comandos exentos de `--dry-run` (Estándares de CLI, requisito
+ * Registro de comandos exentos de `--dry-run` (Estándares de CLI, requerimiento
  * dry-run, ADR-008): cada entrada documenta por qué ese comando no implementa
  * el mecanismo compartido de src/dry-run.ts.
  */

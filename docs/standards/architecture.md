@@ -27,7 +27,7 @@ Ninguna.
 Los procesos hijos (Claude CLI, Git, npm, tests u otros) se lanzan solo a través de `ProcessRunner`. La aplicación **NO DEBE** llamar a `child_process.spawn`, `exec`, `execFile` ni `fork` fuera de la implementación del runner. `ProcessRunner` **DEBE** exponer `run()`, `stream()`, `cancel()` y `timeout()`, usar `spawn` (no `exec`), cancelar y vencer timeout con `SIGTERM` y luego `SIGKILL`, y mapear un exit distinto de 0 del hijo a `ProcessError`. `run()` captura stdout/stderr; `stream()` los emite en tiempo real sin mezclarlos con el stdout contractual de la CLI.
 
 ### Excepciones
-La implementación de `ProcessRunner` **PUEDE** importar `child_process`. Los tests **PUEDEN** mockear `child_process` o el runner. Herramientas de tooling fuera de `src/` (scripts de build, fitness functions) quedan fuera de este requisito.
+La implementación de `ProcessRunner` **PUEDE** importar `child_process`. Los tests **PUEDEN** mockear `child_process` o el runner. Herramientas de tooling fuera de `src/` (scripts de build, fitness functions) quedan fuera de este requerimiento.
 
 ## Modularidad por capacidades
 **ID:** capability-modularity
@@ -40,7 +40,7 @@ El sistema se organiza por capacidades en `src/features/<nombre>/`. Esas carpeta
 
 ## Criterios de cumplimiento
 
-| ID | Requisito | Descripción | Automatizable | Enfoque | Verificación |
+| ID | Requerimiento | Descripción | Automatizable | Enfoque | Verificación |
 |----|-----------|-------------|---------------|---------|--------------|
 | CR-001 | cli-stack | El manifiesto **DEBE** declarar Node `>=22.12` y el proyecto **DEBE** ser ESM (`"type": "module"`). | yes | bloqueante | [checks/architecture.mjs](../../scripts/arch/checks/architecture.mjs) |
 | CR-002 | cli-stack | La CLI **DEBE** implementarse en TypeScript con Commander.js. | yes | bloqueante | [checks/architecture.mjs](../../scripts/arch/checks/architecture.mjs) |

@@ -38,7 +38,7 @@ describe('catálogo de tipos', () => {
     }
   });
 
-  it('alcance, padres y requisitos por tipo', () => {
+  it('alcance, padres y requerimientos por tipo', () => {
     expect(getDescriptor('US').scope).toBe('GLOBAL');
     expect(getDescriptor('TK')).toMatchObject({ scope: 'PARENT', parentTypes: ['US'], requiresParent: true });
     expect(getDescriptor('TC').parentTypes).toEqual(['US', 'WI', 'FT', 'RQ']);

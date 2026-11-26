@@ -22,7 +22,7 @@ Ninguna.
 
 ## Criterios de cumplimiento
 
-| ID | Requisito | Descripción | Automatizable | Enfoque | Verificación |
+| ID | Requerimiento | Descripción | Automatizable | Enfoque | Verificación |
 |----|-----------|-------------|---------------|---------|--------------|
 | CR-001 | eslint | El código TypeScript **DEBE** pasar `npm run lint` (ESLint + typescript-eslint) sin errores. | yes | bloqueante | [checks/coding-style.mjs](../../scripts/arch/checks/coding-style.mjs) |
 

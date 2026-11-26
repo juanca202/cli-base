@@ -27,7 +27,7 @@ Comandos que no producen un resultado de negocio (solo `--help`, `--version` nat
 Los fallos se clasifican con `RuntimeError` como tipo base y las especializaciones `ConfigurationError`, `ValidationError`, `ProcessError`, `ConnectionError` y `ExternalServiceError`. El proceso **DEBE** terminar con un código de salida del conjunto fijo 0–5: 0 éxito; 1 `RuntimeError`; 2 `ValidationError`; 3 `ConfigurationError`; 4 `ConnectionError`; 5 `ProcessError` o `ExternalServiceError`. Ese código es el contrato para que skills y agents reaccionen sin parsear la salida.
 
 ### Excepciones
-`--help` y `--version` del parser **PUEDEN** usar el código de salida que defina Commander (habitualmente 0). Un `process.exit` de emergencia fuera de la CLI (señal, abort del runtime) queda fuera de este requisito.
+`--help` y `--version` del parser **PUEDEN** usar el código de salida que defina Commander (habitualmente 0). Un `process.exit` de emergencia fuera de la CLI (señal, abort del runtime) queda fuera de este requerimiento.
 
 ## Dry-run
 **ID:** dry-run
@@ -40,7 +40,7 @@ Un comando con efectos secundarios que no pueda simularse de forma significativa
 
 ## Criterios de cumplimiento
 
-| ID | Requisito | Descripción | Automatizable | Enfoque | Verificación |
+| ID | Requerimiento | Descripción | Automatizable | Enfoque | Verificación |
 |----|-----------|-------------|---------------|---------|--------------|
 | CR-001 | io-contracts | Todo comando con resultado observable **DEBE** aceptar `--output json`. | yes | bloqueante | [checks/cli.mjs](../../scripts/arch/checks/cli.mjs) |
 | CR-002 | io-contracts | En modo máquina, los mensajes de progreso o diagnóstico **NO DEBEN** escribirse en stdout. | yes | bloqueante | [checks/cli.mjs](../../scripts/arch/checks/cli.mjs) |

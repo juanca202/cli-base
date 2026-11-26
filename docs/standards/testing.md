@@ -27,7 +27,7 @@ Ninguna.
 La compuerta de calidad necesita poder medir cobertura sin un recolector ajeno al runner. La suite **DEBE** poder ejecutarse con cobertura vía `npm run test:coverage`. El proveedor configurado es `@vitest/coverage-v8`.
 
 ### Excepciones
-Ninguna. El umbral numérico no pertenece a este requisito: vive en `coverage-threshold`.
+Ninguna. El umbral numérico no pertenece a este requerimiento: vive en `coverage-threshold`.
 
 ## Umbral de cobertura
 **ID:** coverage-threshold
@@ -42,14 +42,14 @@ Ninguna.
 **ID:** e2e-testing
 **Estado:** Superseded
 
-Retirado por [ADR-010](../adr/ADR-010-pruebas-e2e-en-quality-tests.md): las pruebas E2E del CLI y sus requisitos viven en el repositorio `quality-tests` (su ADR-012 y su estándar de pruebas). Este repositorio no aloja suite, configuración, script ni dependencias E2E.
+Retirado por [ADR-010](../adr/ADR-010-pruebas-e2e-en-quality-tests.md): las pruebas E2E del CLI y sus requerimientos viven en el repositorio `quality-tests` (su ADR-012 y su estándar de pruebas). Este repositorio no aloja suite, configuración, script ni dependencias E2E.
 
 ### Excepciones
 Ninguna.
 
 ## Criterios de cumplimiento
 
-| ID | Requisito | Descripción | Automatizable | Enfoque | Verificación |
+| ID | Requerimiento | Descripción | Automatizable | Enfoque | Verificación |
 |----|-----------|-------------|---------------|---------|--------------|
 | CR-001 | unit-testing | Las pruebas unitarias **DEBEN** implementarse con Vitest. | yes | bloqueante | [checks/testing.mjs](../../scripts/arch/checks/testing.mjs) |
 | CR-002 | coverage | La suite **DEBE** poder ejecutarse con cobertura vía `npm run test:coverage`. | yes | bloqueante | [checks/testing.mjs](../../scripts/arch/checks/testing.mjs) |

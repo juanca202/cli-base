@@ -4,7 +4,7 @@ export default {
     {
       name: 'no-feature-internals',
       comment:
-        'Una feature no importa internos de otra; solo su index público (src/features/<otra>/index.ts, requisito capability-modularity). Una feature no se importa a sí misma por esta regla (pathNot).',
+        'Una feature no importa internos de otra; solo su index público (src/features/<otra>/index.ts, requerimiento capability-modularity). Una feature no se importa a sí misma por esta regla (pathNot).',
       severity: 'error',
       from: { path: '^src/features/([^/]+)/' },
       to: {
